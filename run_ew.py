@@ -34,7 +34,10 @@ from typing import List, Dict, Any
 import pandas as pd
 import numpy as np
 import matplotlib
-matplotlib.use('Agg')
+try:
+    matplotlib.use('Agg')
+except Exception:
+    pass  # Backend might already be set
 import matplotlib.pyplot as plt
 
 from config import get_config

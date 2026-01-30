@@ -34,7 +34,10 @@ from scipy.optimize import curve_fit
 from scipy.special import voigt_profile
 from scipy.integrate import trapezoid
 import matplotlib
-matplotlib.use('Agg')
+try:
+    matplotlib.use('Agg')
+except Exception:
+    pass  # Backend might already be set
 import matplotlib.pyplot as plt
 import base64
 import io

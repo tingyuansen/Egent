@@ -27,8 +27,22 @@ from typing import Optional, Literal
 # Try to load .env file if python-dotenv is available
 try:
     from dotenv import load_dotenv
-    load_dotenv(Path.home() / '.env')
+    # Try local .env first, then home directory
+    env_path = Path('.env')
+    if env_path.exists():
+        load_dotenv(env_path)
+    else:
+        try:
+            home_env = Path.home() / '.env'
+            if home_env.exists():
+                load_dotenv(home_env)
+        except (OSError, RuntimeError):
+            # Path.home() can fail in some cloud environments
+            pass
 except ImportError:
+    pass
+except Exception:
+    # Silently handle any other dotenv errors
     pass
 
 
