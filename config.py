@@ -28,6 +28,7 @@ from typing import Optional, Literal
 try:
     from dotenv import load_dotenv
     # Try local .env first, then home directory
+    # You may refer to the .env.example file for the expected environment variables
     env_path = Path('.env')
     if env_path.exists():
         load_dotenv(env_path)
@@ -74,6 +75,8 @@ class EgentConfig:
     
     # API key (populated from environment, only for openai backend)
     api_key: Optional[str] = field(default=None, repr=False)
+    # API base URL (optional, for custom OpenAI endpoints)
+    base_url: Optional[str] = None
     
     def __post_init__(self):
         """Load settings from environment."""
@@ -101,6 +104,7 @@ class EgentConfig:
         # Load API key for OpenAI backend
         if self.backend == 'openai':
             self.api_key = os.getenv('OPENAI_API_KEY')
+            self.base_url = os.getenv('OPENAI_API_BASE')
         
         # Set default output directory
         if self.output_dir is None:
