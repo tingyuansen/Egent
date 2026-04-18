@@ -50,15 +50,18 @@ Add your OpenAI API key to your environment:
 export OPENAI_API_KEY='your-openai-key'
 ```
 
-Or create a `~/.env` file:
+Or create a `.env` file:
 ```bash
 OPENAI_API_KEY=your-openai-key
 ```
 
-Optional: Override the default model (GPT-5-mini):
+Optional: Override the default model (GPT-5-mini) and set custom API base URL if needed:
 ```bash
 export EGENT_MODEL=gpt-5
+export OPENAI_API_BASE="http://your-custom-base-url/v1"
 ```
+
+You may refer to the `.env.example` file for the expected environment variables and their usage (see `config.py` for details).
 
 ### Local Backend (Apple Silicon)
 
