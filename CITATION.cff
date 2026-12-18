@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use Egent in your research, please cite the paper below (preferred-citation)."
+title: "Egent: Equivalent-width measurements from stellar spectra"
+abstract: "Egent measures equivalent widths of absorption lines in rest-frame, high-resolution stellar spectra. It fits multi-Voigt models with automated continuum estimation and uses a vision-language model to review marginal or poor fits."
+authors:
+  - family-names: Ting
+    given-names: Yuan-Sen
+  - family-names: Saad
+    given-names: Serat Mahmud
+  - family-names: Liu
+    given-names: Fan
+  - family-names: Shen
+    given-names: Yuting
+license: MIT
+repository-code: "https://github.com/tingyuansen/Egent"
+url: "https://ascl.net/2609.005"
+identifiers:
+  - type: other
+    value: "ascl:2609.005"
+    description: "Astrophysics Source Code Library entry"
+  - type: other
+    value: "2026ascl.soft09005T"
+    description: "ADS bibcode of the ASCL entry"
+keywords:
+  - astronomy
+  - stellar spectroscopy
+  - equivalent widths
+  - large language models
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ting
+      given-names: Yuan-Sen
+    - family-names: Saad
+      given-names: Serat Mahmud
+    - family-names: Liu
+      given-names: Fan
+    - family-names: Shen
+      given-names: Yuting
+  title: "Egent: An Autonomous Agent for Equivalent Width Measurement"
+  journal: "The Open Journal of Astrophysics"
+  volume: 9
+  year: 2026
+  month: 5
+  doi: "10.33232/001c.161879"
+  url: "https://doi.org/10.33232/001c.161879"

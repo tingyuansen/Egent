@@ -1,5 +1,8 @@
 # Egent: LLM-Powered Equivalent Width Measurement
 
+[![ascl:2609.005](https://img.shields.io/badge/ascl-2609.005-blue.svg?colorB=262255)](https://ascl.net/2609.005)
+[![DOI](https://img.shields.io/badge/DOI-10.33232%2F001c.161879-blue)](https://doi.org/10.33232/001c.161879)
+
 An autonomous equivalent width (EW) measurement system for high-resolution stellar spectra, combining optimized Voigt fitting with LLM vision-based quality assessment.
 
 **🌐 Try it online: [https://ew-agent.streamlit.app/](https://ew-agent.streamlit.app/)**
@@ -289,25 +292,28 @@ plot = get_fit_plot()
 If you use Egent in your research, please cite:
 
 ```bibtex
-@ARTICLE{2025arXiv251201270T,
-       author = {{Ting}, Yuan-Sen and {Mahmud Saad}, Serat and {Liu}, Fan and {Shen}, Yuting},
+@ARTICLE{2026OJAp....961879T,
+       author = {{Ting}, Yuan-Sen and {Saad}, Serat Mahmud and {Liu}, Fan and {Shen}, Yuting},
         title = "{Egent: An Autonomous Agent for Equivalent Width Measurement}",
-      journal = {arXiv e-prints},
+      journal = {The Open Journal of Astrophysics},
      keywords = {Instrumentation and Methods for Astrophysics, Astrophysics of Galaxies, Solar and Stellar Astrophysics},
-         year = 2025,
-        month = dec,
-          eid = {arXiv:2512.01270},
-        pages = {arXiv:2512.01270},
+         year = 2026,
+        month = may,
+       volume = {9},
+        pages = {61879},
+          doi = {10.33232/001c.161879},
 archivePrefix = {arXiv},
        eprint = {2512.01270},
  primaryClass = {astro-ph.IM},
-       adsurl = {https://ui.adsabs.harvard.edu/abs/2025arXiv251201270T},
+       adsurl = {https://scixplorer.org/abs/2026OJAp....961879T},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
 ```
 
-Paper: [arXiv:2512.01270](https://arxiv.org/abs/2512.01270)
+Paper: [The Open Journal of Astrophysics, 9 (2026)](https://doi.org/10.33232/001c.161879) ([arXiv:2512.01270](https://arxiv.org/abs/2512.01270))
+
+Egent is listed in the Astrophysics Source Code Library as [ascl:2609.005](https://ascl.net/2609.005). `CITATION.cff` has the same information in machine-readable form.
 
 ## License
 
-MIT License
+MIT License. See [LICENSE](LICENSE).
