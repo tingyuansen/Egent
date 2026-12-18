@@ -43,7 +43,7 @@ class LLMClient:
         config.validate()
         
         self.model_id = config.model_id
-        self.client = OpenAI(api_key=config.api_key)
+        self.client = OpenAI(api_key=config.api_key, base_url=config.base_url)
     
     def chat(
         self,
